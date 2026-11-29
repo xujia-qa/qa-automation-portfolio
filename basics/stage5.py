@@ -3,7 +3,7 @@ def check_status(code):
     try:
         code = int(code)                 #尝试转成整数，可能失败
     except (TypeError, ValueError):      #转不了（None / "abc"）就接住
-        return "inbalid"                 #不崩，返回 invaild
+        return "invalid"                 #不崩，返回 invalid
 
     if 200 <=code <300:
         return "pass"

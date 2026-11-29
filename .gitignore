@@ -1,7 +1,10 @@
-﻿__pycache__/
+__pycache__/
 *.py[cod]
 .venv/
 venv/
 codes.txt
 *.log
 .DS_Store
+.vscode/
+code.txt
+.pytest_cache/
