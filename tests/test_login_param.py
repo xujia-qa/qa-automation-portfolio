@@ -14,3 +14,4 @@ CASES = [
 def test_login_with_data(username, password, expected_status):
     r = requests.post(LOGIN_URL, json={"username": username, "password": password}, timeout=15)
     assert r.status_code == expected_status
+    
